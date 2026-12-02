@@ -45,13 +45,13 @@ const colors = {
 };
 
 const moods = {
-    "Pretty good": "I'm happy to hear that! Let's make today a little sweeter.",
+    "Pretty good": "That's great to hear! I'm glad you stopped by.",
 
-    "A little tired": "You've probably had a long day. You don't have to do anything special here. Let's take a little break together.",
+    "A little tired": "Sounds like a long day. Make yourself comfortable and take a break with me.",
 
-    "A little lonely": "I'm glad you stopped by. Would you like to spend a little time together?",
+    "A little lonely": "I'm glad you're here. Let's hang out for a while.",
 
-    "Just looking around": "Sometimes it's lovely to have nowhere in particular to go. Make yourself comfortable."
+    "Just looking around": "Feel free to look around and make yourself at home."
 };
 
 const treats = {
@@ -61,7 +61,7 @@ const treats = {
 };
 
 const rooms = [
-    ["loft.gif", "My cozy little loft"],
+    ["loft.gif", "My cozy loft"],
     ["blue-room.gif", "A quiet blue room"],
     ["bedroom.jpg", "My bedroom"]
 ];
@@ -1312,8 +1312,8 @@ $("nextRoom").onclick = nextRoom;
 
 $("gift").onclick = () => {
     dialog(
-        "A little gift ♡",
-        "A little heart gem for your visit.",
+        "A gift for you ♡",
+        "A heart gem to remember your visit. ",
         [
             [
                 "Accept ♡",
@@ -1460,14 +1460,14 @@ invitation.innerHTML = `
         </h2>
 
         <p>
-            I've prepared a little break for us.
-            Come and join me whenever you're ready.
+            I'm taking a break and would love some company.
+            Join me whenever you like.
         </p>
     </div>
 
     <div class="invitation-action">
         <button id="startMoment">
-            Start our little moment ♡ →
+            Join me ♡ →
         </button>
 
         <small>
@@ -1512,15 +1512,15 @@ function updateInvitation() {
             "Let's hang out! ♡";
 
         description.textContent =
-            "I've prepared a little break for us. " +
-            "Come and join me whenever you're ready.";
+            "I'm taking a break and would love some company. " +
+            "Join me whenever you like.";
 
         button.textContent =
             state.revealed
                 ? "Explore Lulu's other side →"
                 : state.stage > 0
-                    ? "Continue our little moment ♡ →"
-                    : "Start our little moment ♡ →";
+                    ? "Continue ♡ →"
+                    : "Join me ♡ →";
     }
 }
 
@@ -1539,7 +1539,7 @@ momentWindow.setAttribute(
 momentWindow.innerHTML = `
     <div class="moment-titlebar">
         <span id="momentTitle">
-            ♡ A Little Escape with Lulu
+            ♡ Time with Lulu
         </span>
 
         <button id="closeMoment"
@@ -1578,7 +1578,7 @@ function closeMoment() {
         $("reopenResponse").hidden = false;
 
         $("reopenResponse").textContent =
-            "♡ Continue our little moment";
+            "♡ Continue with Lulu";
     }
 }
 
@@ -1649,7 +1649,7 @@ $("phoneMessageItem").onclick = () => {
     $("phoneMessageView").hidden = false;
     $("phoneBack").disabled = false;
     $("phoneAccept").textContent = state.revealed ? "Explore Lulu's other side →" : "Join Lulu ♡";
-    $("phoneMessageBody").replaceChildren(node("p", "Hi, " + visitorName() + "! ♡"), node("p", "I was just about to take a little break. Would you like to spend some time with me?"), node("p", "— Lulu"));
+    $("phoneMessageBody").replaceChildren(node("p", "Hi, " + visitorName() + "! ♡"), node("p", "I was just about to take a break. Want to join me?"), node("p", "— Lulu"));
     trace("Text message opened", "Mark invitation as read", "Optional invitation displayed");
 };
 $("phoneBack").onclick = phoneInbox;
@@ -1662,7 +1662,7 @@ const desktopNotes = $("desktopWindowContent").innerHTML;
 const desktopApps = {
     notes: ["Notes.txt", desktopNotes],
     pictures: ["Pictures", `<div class="desktop-picture-grid"><figure><img src="images/loft.gif" alt="Room"><figcaption>My room</figcaption></figure><figure><img src="images/tea-cake.gif" alt="Cake"><figcaption>Tea time</figcaption></figure><figure><img src="images/collection-cute-animals.jpg" alt="Toys"><figcaption>My toys</figcaption></figure></div><button class="desktop-shortcut" data-desktop-link="album">Open photo album →</button>`],
-    letters: ["Letters", `<div class="desktop-letter"><strong>My little letter box ♡</strong><p>Little messages from visitors to my homepage.</p></div><button class="desktop-shortcut" data-desktop-link="guest">Open guestbook →</button>`],
+    letters: ["Letters", `<div class="desktop-letter"><strong>My letter box ♡</strong><p>Messages from visitors to my homepage.</p></div><button class="desktop-shortcut" data-desktop-link="guest">Open guestbook →</button>`],
     music: ["Carefree.mp3", `<div class="desktop-music"><img src="images/cover-kawaii-magazine.jpg" alt="Album"><div class="desktop-music-info"><strong>Carefree</strong><small>Lulu's favorite tune</small><button id="desktopPlay">Play ♫</button></div></div>`]
 };
 function closeStartMenu() {
@@ -1788,7 +1788,7 @@ function renderStage(stage) {
     $("momentTitle").textContent =
         stage >= 5
             ? "LULU_ENGINE / EXPERIENCE INSPECTOR"
-            : "♡ A Little Escape with Lulu";
+            : "♡ Time with Lulu";
 
     switch (stage) {
         case 0:
@@ -1829,7 +1829,7 @@ function renderStage(stage) {
 
 function renderMood() {
     setContent(`
-        ${progress(0, "A Little Escape")}
+        ${progress(0, "Time with Lulu")}
 
         <img class="moment-avatar"
             src="images/lulu.png"
@@ -1840,7 +1840,7 @@ function renderMood() {
         <p class="moment-center">
             I'm glad you're here,
             ${escapeHTML(visitorName())}.
-            Tell me a little about your day.
+            Tell me how your day has been.
         </p>
 
         <p class="moment-instruction">
@@ -1873,7 +1873,7 @@ function renderMood() {
 
         ${primaryAction(
             "continueMood",
-            "Let's take a little break →",
+            "Let's relax →",
             moods[state.mood]
                 ? "Ready when you are ♡"
                 : "Choose a feeling to continue.",
@@ -1919,9 +1919,9 @@ function renderMood() {
 
 function renderRoom() {
     setContent(`
-        ${progress(1, "A Little Escape")}
+        ${progress(1, "Time with Lulu")}
 
-        <h1>A little break together</h1>
+        <h1>Make yourself at home</h1>
 
         <div class="moment-speech">
             ${escapeHTML(
@@ -1933,7 +1933,7 @@ function renderRoom() {
         <p class="moment-instruction">
             Make the room comfortable,
             play some music if you like,
-            and choose a little treat.
+            and pick something to enjoy.
         </p>
 
         <div id="cozyRoom"
@@ -1958,7 +1958,7 @@ function renderRoom() {
             <button id="toggleLamp">
                 ${state.lamp
                     ? "Turn off the lamp"
-                    : "Turn on the little lamp"}
+                    : "Turn on the lamp"}
             </button>
 
             <button id="momentMusic">
@@ -1999,13 +1999,13 @@ function renderRoom() {
                 ? "Let's enjoy " +
                   state.treat.toLowerCase() +
                   " together. ♡"
-                : "A little something to make today sweeter."
+                : "Pick whatever sounds good."
             }
         </p>
 
         ${primaryAction(
             "continueRoom",
-            "Continue to my little surprise →",
+            "Open your surprise →",
             "Take as much time as you like."
         )}
     `);
@@ -2021,7 +2021,7 @@ function renderRoom() {
         $("toggleLamp").textContent =
             state.lamp
                 ? "Turn off the lamp"
-                : "Turn on the little lamp";
+                : "Turn on the lamp";
 
         trace(
             "Lamp: " + state.lamp,
@@ -2079,17 +2079,17 @@ function renderRoom() {
 
 function renderGift() {
     setContent(`
-        ${progress(2, "A Little Escape")}
+        ${progress(2, "Time with Lulu")}
 
         <img class="moment-avatar"
             src="images/lulu.png"
             alt="Lulu">
 
-        <h1>A little something for you</h1>
+        <h1>A gift for you</h1>
 
         <p class="moment-center">
             I'd like you to have something
-            to remember our little moment.
+            to remember today.
         </p>
 
         <p class="moment-instruction">
@@ -2122,7 +2122,7 @@ function renderGift() {
             "continueGift",
             "Keep my gift & open Lulu's letter →",
             state.giftOpened
-                ? "Your little gift is ready."
+                ? "Your gift is ready."
                 : "Unwrap your gift to continue.",
             !state.giftOpened
         )}
@@ -2142,7 +2142,7 @@ function renderGift() {
                     </div>
 
                     <p>
-                        A little
+                        A
                         ${state.color.toLowerCase()}
                         heart, just for you.
                     </p>
@@ -2156,7 +2156,7 @@ function renderGift() {
             $("continueGift").disabled = false;
 
             $("continueGiftHint").textContent =
-                "Your little gift is ready.";
+                "Your gift is ready.";
 
         } else {
             $("giftExperience").innerHTML = `
@@ -2228,7 +2228,7 @@ function renderGift() {
         $("collection").replaceChildren(heart);
 
         $("giftStatus").textContent =
-            "A little " +
+            "A " +
             state.color.toLowerCase() +
             " heart from Lulu ♡";
 
@@ -2243,13 +2243,13 @@ function renderGift() {
 function letterParagraphs() {
     const moodLine = {
         "Pretty good":
-            "I'm happy I could share a little part of your lovely day.",
+            "I'm glad I got to be part of your day.",
 
         "A little tired":
-            "I hope our little break helped you feel a little more rested.",
+            "I hope you feel more rested after our break.",
 
         "A little lonely":
-            "I'm really glad we got to spend a little time together.",
+            "I'm really glad we got to hang out.",
 
         "Just looking around":
             "I'm happy our paths crossed today."
@@ -2266,7 +2266,7 @@ function letterParagraphs() {
 
     if (state.lamp) {
         memories.push(
-            "the little lamp we turned on"
+            "the lamp we turned on"
         );
     }
 
@@ -2277,7 +2277,7 @@ function letterParagraphs() {
     }
 
     let memoryLine =
-        "I'll remember our little moment together.";
+        "I'll remember the time we spent together.";
 
     if (memories.length) {
         memoryLine =
@@ -2289,7 +2289,7 @@ function letterParagraphs() {
     return [
         "Dear " + visitorName() + ",",
 
-        "Thank you for spending a little time with me today.",
+        "Thanks for spending time with me today.",
 
         moodLine,
 
@@ -2297,9 +2297,9 @@ function letterParagraphs() {
 
         "I picked a " +
             state.color.toLowerCase() +
-            " heart for you. I hope it reminds you of our little moment.",
+            " heart for you. I hope it reminds you of today.",
 
-        "Sometimes the smallest moments are the loveliest ones.",
+        "I really enjoyed your company.",
 
         "I hope you'll come back and see me again. ♡"
     ];
@@ -2307,7 +2307,7 @@ function letterParagraphs() {
 
 function renderLetter() {
     setContent(`
-        ${progress(3, "A Little Escape")}
+        ${progress(3, "Time with Lulu")}
 
         <h1>A letter for you</h1>
 
@@ -2321,7 +2321,7 @@ function renderLetter() {
             aria-live="polite">
 
             <p>
-                A little letter from Lulu...
+                A letter from Lulu...
             </p>
         </div>
 
@@ -2350,7 +2350,7 @@ function writeLetter() {
         "Lulu is writing...";
 
     $("writeLetterHint").textContent =
-        "A little patience ♡";
+        "Just a moment ♡";
 
     let index = 0;
 
@@ -3288,7 +3288,7 @@ function generatedLetter() {
 
         if (state.lamp) {
             memories.push(
-                "the little lamp we turned on"
+                "the lamp we turned on"
             );
         }
 
@@ -3303,7 +3303,7 @@ function generatedLetter() {
                 ? "I'll remember " +
                   memories.join(", ") +
                   "."
-                : "I'll remember our little moment together."
+                : "I'll remember the time we spent together."
         );
     }
 
@@ -3386,7 +3386,7 @@ function renderCharacter() {
 
                 <small id="characterMemory"
                     class="memory-tag">
-                    Our little memories
+                    Our memories
                 </small>
 
                 <small id="activeTraits"></small>
@@ -3605,7 +3605,7 @@ const operatorResponses = {
         label: "Encourage a longer visit",
 
         message:
-            "You've had a long day! Why don't we listen to some music together? I have a few little surprises for you, too. ♡",
+            "You've had a long day! Why don't we listen to some music together? I have a few surprises for you, too. ♡",
 
         explanation:
             "The response combines emotional reassurance with additional activities."
@@ -3914,7 +3914,7 @@ function renderReflection() {
             dock.hidden = true;
 
             $("startMoment").textContent =
-                "Revisit our little moment ♡ →";
+                "Spend time with Lulu again ♡ →";
 
             $("startMoment").onclick = () => {
                 state.mood = "";
@@ -4024,7 +4024,7 @@ $("leave").onclick = () => {
     dialog(
         "See you around ♡",
 
-        "Thank you for visiting my little corner.",
+        "Thanks for stopping by!",
 
         [
             [
