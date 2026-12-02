@@ -1,10 +1,5 @@
 "use strict";
 
-/* =========================================
-   LULU'S LITTLE CORNER
-   Expressive Interfaces
-========================================= */
-
 const $ = id => document.getElementById(id);
 const $$ = selector => [...document.querySelectorAll(selector)];
 
