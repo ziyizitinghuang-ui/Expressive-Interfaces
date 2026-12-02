@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lulu's Corner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<section class="welcome" id="welcome">
+    <div class="welcome-card">
+        <img class="welcome-divider" src="images/divider-glitter-strawberries.gif" alt="">
+        <img class="welcome-lulu" src="images/lulu.png" alt="Lulu">
+        <h2>Lulu's Corner</h2>
+        <p>A little place to slow down, collect pretty things and enjoy your day.</p>
+        <button id="enter">Come inside ♡</button>
+        <p class="tiny">Stay for as long as you like.</p>
+        <img class="blinkie" src="images/blinkie-sending-love.gif" alt="Sending love">
+    </div>
+</section>
+
+<div id="site" hidden>
+
+    <!-- Left sidebar -->
+    <aside class="outer-left">
+        <img class="outer-toy" src="images/collection-ice-cream.png" alt="">
+
+        <section class="plain-section">
+            <h2>SITE INFO</h2>
+            <button data-target="about">☆ About Lulu</button>
+            <button data-target="diary">→ Diary archive</button>
+            <button data-target="room">My little room</button>
+            <button data-target="album">Photo library</button>
+            <button data-target="guest">Guestbook</button>
+            <button data-target="treasures">Little treasures</button>
+            <button data-target="favorites">My favorites</button>
+        </section>
+
+        <div class="plain-section site-details">
+            <p>est. 2005</p>
+            <p>last update: today</p>
+            <p>best viewed with love ♡</p>
+        </div>
+
+        <div class="visitor">
+            <div class="counter">000001</div>
+            <small>you are my visitor!</small>
+        </div>
+
+        <div class="blinkie-stack">
+            <img src="images/blinkie-hello-kitty.gif" alt="Hello Kitty">
+            <img src="images/blinkie-angelic-pretty.gif" alt="Angelic Pretty">
+            <img src="images/blinkie-smile.gif" alt="Smile">
+            <img src="images/blinkie-sakura.gif" alt="Sakura">
+            <img src="images/blinkie-cheese.gif" alt="Cheese">
+        </div>
+
+        <img class="side-photo" src="images/collection-puppies.jpg" alt="Cute puppies">
+
+        <section class="plain-section">
+            <h2>WEB FRIENDS ♡</h2>
+            <p>Little garden</p>
+            <p>Strawberry club</p>
+            <p>Cloud diary</p>
+            <p>Sweet memories</p>
+        </section>
+
+        <div class="pixel-row">
+            <img src="images/icon-bear.gif" alt="">
+            <img src="images/icon-rainbow.gif" alt="">
+            <img src="images/icon-puppy.gif" alt="">
+            <img src="images/icon-cherries.gif" alt="">
+        </div>
+    </aside>
+
+    <!-- Main website -->
+    <div class="central">
+        <div class="topline">
+            <span>♡ lulu's homepage / since 2005</span>
+            <span>made with love · updated today</span>
+        </div>
+
+        <header class="hero">
+            <img class="hero-lulu" src="images/lulu.png" alt="Lulu">
+
+            <div class="hero-title">
+                <small>(｡♡‿♡｡) WELCOME!!</small>
+                <h1>Lulu's Corner</h1>
+                <p>A scrapbook of my everyday life.</p>
+                <div class="hero-note">My favorite things ♡</div>
+            </div>
+
+            <img class="hero-toy" src="images/toy-yellow-character.png" alt="">
+            <img class="hero-tea" src="images/tea-set.png" alt="">
+            <img class="hero-icecream" src="images/collection-ice-cream.png" alt="">
+            <img class="hero-heart" src="images/heart.png" alt="">
+            <img class="hero-magazine" src="images/cover-colorful-toys.jpg" alt="">
+
+            <span class="hero-sparkle sparkle-one">✧</span>
+            <span class="hero-sparkle sparkle-two">♡</span>
+            <span class="hero-sparkle sparkle-three">✦</span>
+
+            <div class="hero-new">Lulu's picks ♡</div>
+            <div class="hero-divider"></div>
+        </header>
+
+        <nav class="navigation">
+            <button data-target="about">⌂ HOME</button>
+            <button data-target="diary">▣ DIARY</button>
+            <button data-target="room">♡ MY ROOM</button>
+            <button data-target="album">▧ PHOTOS</button>
+            <button data-target="guest">✉ GUESTBOOK</button>
+            <button id="leave">GOODBYE ↗</button>
+        </nav>
+
+        <div class="under-nav">
+            <img src="images/banner-pink-bunnies.png" alt="">
+            <span>Today is a lovely day!</span>
+            <img src="images/blinkie-sending-love.gif" alt="">
+        </div>
+
+        <div class="layout">
+
+            <!-- Profile column -->
+            <aside class="profile-column">
+
+                <section class="panel pink" id="about">
+                    <h2>♡ About Lulu</h2>
+                    <div class="inside">
+                        <div class="portrait">
+                            <img src="images/lulu.png" alt="Lulu">
+                        </div>
+
+                        <h3 class="profile-name">Lulu ♡</h3>
+                        <p>Hi, I'm Lulu! I love taking pictures, collecting stickers and listening to music.</p>
+                        <p>I made this little website for all the things that make me happy.</p>
+                        <p>Make yourself at home!</p>
+
+                        <label for="nickname">What should I call you?</label>
+                        <input id="nickname" maxlength="24" placeholder="Your nickname">
+                        <button id="saveName">Save ♡</button>
+                    </div>
+                </section>
+
+                <img class="full-image" src="images/banner-colorful-stationery.gif" alt="">
+
+                <section class="panel yellow" id="favorites">
+                    <h2>My favorite things</h2>
+                    <div class="inside favorite-list">
+                        <p>
+                            <img src="images/icon-bear.gif" alt="">
+                            Little toys
+                        </p>
+                        <p>
+                            <img src="images/icon-cherries.gif" alt="">
+                            Strawberry cakes
+                        </p>
+                        <p>
+                            <img src="images/icon-rainbow.gif" alt="">
+                            Colorful rooms
+                        </p>
+                        <p>
+                            <img src="images/icon-pink-bunny.gif" alt="">
+                            Cute stationery
+                        </p>
+                    </div>
+                </section>
+
+                <section class="panel pink">
+                    <h2>♡ My collection</h2>
+                    <div class="inside">
+                        <img class="full-image" src="images/collection-honey-bear.jpg" alt="Honey bear">
+                        <p class="photo-note">Something sweet!</p>
+                        <img class="full-image" src="images/collection-pink-clock.jpg" alt="Pink clock">
+                    </div>
+                </section>
+
+                <div class="blinkie-stack">
+                    <img src="images/blinkie-angelic.gif" alt="">
+                    <img src="images/blinkie-rainy-days.gif" alt="">
+                    <img src="images/blinkie-my-girl.gif" alt="">
+                </div>
+            </aside>
+
+            <!-- Main column -->
+            <main class="main-column">
+
+                <section class="panel pink" id="diary">
+                    <h2>
+                        <span>★ Recent diary</span>
+                        <small>little updates</small>
+                    </h2>
+
+                    <div class="inside" id="diaryList">
+                        <article>
+                            <img src="images/blue-room.gif" alt="">
+                            <div>
+                                <h3>A morning by my window</h3>
+                                <p>Opened the curtains and listened to my favorite song twice.</p>
+                                <small>Yesterday · 2 photos</small>
+                            </div>
+                        </article>
+
+                        <article>
+                            <img src="images/tea-cake.gif" alt="">
+                            <div>
+                                <h3>A lovely afternoon</h3>
+                                <p>Tried a strawberry cake with my afternoon tea.</p>
+                                <small>September 16 · 3 photos</small>
+                            </div>
+                        </article>
+
+                        <article>
+                            <img src="images/collection-cute-animals.jpg" alt="">
+                            <div>
+                                <h3>My little collection</h3>
+                                <p>Found a tiny bear sticker for my scrapbook.</p>
+                                <small>September 12 · 4 photos</small>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="panel blue room" id="room">
+                    <h2>♡ Lulu's mini room</h2>
+                    <div class="inside">
+                        <button id="roomView" aria-label="View another room">
+                            <img id="roomImage" src="images/loft.gif" alt="Lulu's cozy room">
+                        </button>
+
+                        <div class="room-caption">
+                            <span id="roomCaption">My cozy little loft</span>
+                            <button id="nextRoom">Next room »</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Music player -->
+                <section class="panel music-panel">
+                    <h2>♫ Lulu's music box</h2>
+                    <div class="player">
+                        <div class="albumart">
+                            <img src="images/cover-kawaii-magazine.jpg" alt="Album artwork">
+                        </div>
+
+                        <div class="player-right">
+                            <div class="player-screen">Now playing ♫</div>
+                            <img class="player-device" src="images/mp3.png" alt="Silver MP3 player">
+
+                            <div class="music-wheel">
+                                <span class="wheel-menu">MENU</span>
+                                <span class="wheel-prev">◀◀</span>
+                                <span class="wheel-next">▶▶</span>
+                                <button id="play" aria-label="Play or pause music">▶</button>
+                                <span class="wheel-bottom">♫</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="track">Carefree · paused</div>
+                </section>
+
+                <div class="decorative-divider">
+                    <img src="images/divider-kissing-cats.gif" alt="">
+                </div>
+
+                <!-- Lulu's Desktop -->
+                <section class="panel green desktop-panel" id="desktop">
+                    <h2>
+                        <span>✿ Lulu's Desktop</span>
+                        <small>My little PC</small>
+                    </h2>
+
+                    <div class="desktop-shell">
+                        <div class="desktop-wallpaper">
+                            <div class="desktop-icons" role="group" aria-label="Desktop applications">
+
+                                <!-- Pictures icon -->
+                                <button type="button" class="desktop-app" data-app="pictures"
+                                    aria-controls="desktopWindow" aria-pressed="false">
+
+                                    <svg class="desktop-icon" viewBox="0 0 48 48" aria-hidden="true">
+                                        <path d="M5 12H19L24 17H43V39H5Z" fill="#e6c36c" stroke="#9d8040" stroke-width="2"/>
+                                        <rect x="13" y="8" width="26" height="25" fill="#fffaf0" stroke="#a6a18b" stroke-width="1.5"/>
+                                        <circle cx="31" cy="15" r="3.5" fill="#e8bc77"/>
+                                        <path d="M15 29L22 20L28 25L34 19L37 29Z" fill="#94b985"/>
+                                        <path d="M4 22H44L40 41H7Z" fill="#f3d88f" stroke="#a68b4f" stroke-width="1.5"/>
+                                    </svg>
+
+                                    <span>Pictures</span>
+                                </button>
+
+                                <!-- Letters icon -->
+                                <button type="button" class="desktop-app" data-app="letters"
+                                    aria-controls="desktopWindow" aria-pressed="false">
+
+                                    <svg class="desktop-icon" viewBox="0 0 48 48" aria-hidden="true">
+                                        <rect x="5" y="12" width="38" height="27" rx="2" fill="#f4c4d9" stroke="#ad7896" stroke-width="1.5"/>
+                                        <path d="M5 13L24 29L43 13" fill="#fbe4ed" stroke="#ad7896" stroke-width="1.5"/>
+                                        <path d="M5 38L18 24M43 38L30 24" fill="none" stroke="#c18aa6" stroke-width="1.5"/>
+                                        <path d="M24 32C12 25 19 19 24 25C29 19 36 25 24 32Z" fill="#d680aa"/>
+                                    </svg>
+
+                                    <span>Letters</span>
+                                </button>
+
+                                <!-- Music icon -->
+                                <button type="button" class="desktop-app" data-app="music"
+                                    aria-controls="desktopWindow" aria-pressed="false">
+
+                                    <svg class="desktop-icon" viewBox="0 0 48 48" aria-hidden="true">
+                                        <circle cx="24" cy="24" r="19" fill="#d6e7ed" stroke="#8a9ca9" stroke-width="1.5"/>
+                                        <path d="M24 5L30 18L43 24L30 30L24 43L18 30L5 24L18 18Z" fill="#e4d8ee"/>
+                                        <circle cx="24" cy="24" r="10" fill="#f7f5ee" stroke="#b2a6c1"/>
+                                        <circle cx="24" cy="24" r="4" fill="#9eafc5"/>
+                                        <path d="M35 7V25M35 7L44 10V14L35 11" fill="#9c79b6" stroke="#9c79b6" stroke-width="2"/>
+                                        <ellipse cx="31" cy="26" rx="5" ry="3.5" fill="#9c79b6"/>
+                                    </svg>
+
+                                    <span>Music</span>
+                                </button>
+
+                                <!-- Notes icon -->
+                                <button type="button" class="desktop-app active" data-app="notes"
+                                    aria-controls="desktopWindow" aria-pressed="true">
+
+                                    <svg class="desktop-icon" viewBox="0 0 48 48" aria-hidden="true">
+                                        <rect x="9" y="5" width="31" height="38" rx="2" fill="#d9c4e9" stroke="#a08bb7" stroke-width="1.5"/>
+                                        <rect x="14" y="9" width="22" height="30" fill="#fff9ec"/>
+                                        <path d="M18 16H32M18 22H32M18 28H29M18 34H31" stroke="#c8b7d1" stroke-width="1.5"/>
+                                        <path d="M5 12H13M5 20H13M5 28H13M5 36H13" stroke="#a28bad" stroke-width="3" stroke-linecap="round"/>
+                                    </svg>
+
+                                    <span>Notes</span>
+                                </button>
+                            </div>
+
+                            <!-- Desktop application window -->
+                            <div class="desktop-window" id="desktopWindow">
+                                <div class="desktop-window-bar">
+                                    <span id="desktopWindowTitle">♡ Notes.txt</span>
+                                    <button type="button" id="desktopClose" aria-label="Close desktop window">×</button>
+                                </div>
+
+                                <div id="desktopWindowContent" class="desktop-window-content" aria-live="polite">
+                                    <div class="desktop-notepad">
+                                        <p class="desktop-note-date">November 28 ♡</p>
+                                        <p>Things to do this weekend...</p>
+
+                                        <ul>
+                                            <li>Find some new stickers.</li>
+                                            <li>Make a strawberry cake.</li>
+                                            <li>Update my little homepage.</li>
+                                        </ul>
+
+                                        <p class="desktop-signature">— Lulu</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="desktop-empty" id="desktopEmpty" hidden>
+                                Click an icon to open a little window.
+                            </p>
+                        </div>
+
+                        <!-- Desktop taskbar -->
+                        <div class="desktop-taskbar">
+                            <button type="button" id="desktopStart"
+                                aria-expanded="false" aria-controls="desktopStartMenu">
+                                <span>✿</span> Start
+                            </button>
+
+                            <span id="desktopTask">Notes.txt</span>
+                            <span id="desktopClock">00:00</span>
+
+                            <div class="desktop-start-menu" id="desktopStartMenu" hidden>
+                                <strong>Lulu's PC ♡</strong>
+                                <button type="button" data-app="pictures">Pictures</button>
+                                <button type="button" data-app="letters">Letters</button>
+                                <button type="button" data-app="music">Music</button>
+                                <button type="button" data-app="notes">Notes</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Memory column -->
+            <div class="memory-column">
+
+                <section class="panel green" id="album">
+                    <h2>✿ Photo album</h2>
+                    <div class="inside photos" id="photos">
+                        <figure>
+                            <img src="images/bedroom.jpg" alt="Bedroom">
+                            <figcaption>My bedroom</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="images/tea-cake.gif" alt="Afternoon tea">
+                            <figcaption>Afternoon tea</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="images/loft.gif" alt="Favorite room">
+                            <figcaption>My favorite room</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="images/pool.gif" alt="Swimming pool">
+                            <figcaption>A day by the pool</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <!-- Guestbook -->
+                <section class="panel pink guest-window" id="guest">
+                    <h2>Lulu's letter box ♡</h2>
+                    <div class="window-menu">Incoming mail　 ·　 Little notes</div>
+                    <div class="window-tools">✉　 To Lulu　 ·　 With love ♡</div>
+
+                    <div class="inside">
+                        <div class="guest-paper">
+                            <p><strong>Lulu / today</strong></p>
+                            <p>Thanks for stopping by! ♡</p>
+                            <div id="messages"></div>
+                        </div>
+
+                        <label for="message">Leave a little note</label>
+                        <textarea id="message" maxlength="250" rows="3"></textarea>
+                        <button id="sign">Sign guestbook ♡</button>
+                    </div>
+                </section>
+
+                <!-- Gifts and collection -->
+                <section class="panel yellow" id="treasures">
+                    <h2>♡ Little treasures</h2>
+                    <div class="inside">
+                        <div class="treats">
+                            <img src="images/dessert.gif" alt="Dessert">
+                            <img src="images/pastry.gif" alt="Pastry">
+                            <img src="images/coffee-dessert.gif" alt="Coffee and dessert">
+                        </div>
+
+                        <p id="giftStatus" aria-live="polite">A little surprise is waiting for you.</p>
+                        <button id="gift">Open gift ♡</button>
+                        <div id="collection"></div>
+                    </div>
+                </section>
+
+                <section class="panel pink">
+                    <h2>Things I love ♡</h2>
+                    <div class="collection-grid">
+                        <img src="images/collection-pink-bunny.jpg" alt="">
+                        <img src="images/collection-ice-cream.jpg" alt="">
+                        <img src="images/cover-colorful-toys.jpg" alt="">
+                        <img src="images/collection-cute-animals.jpg" alt="">
+                    </div>
+                </section>
+            </div>
+
+            <!-- Memo column -->
+            <aside class="memo-column">
+
+                <section class="panel green memo-panel">
+                    <h2>Today's little list</h2>
+                    <div class="inside memo-list">
+                        <label><input type="checkbox"> Listen to music</label>
+                        <label><input type="checkbox"> Write a diary</label>
+                        <label><input type="checkbox"> Have some tea</label>
+                        <label><input type="checkbox"> Collect stickers</label>
+                        <label><input type="checkbox"> Take pictures</label>
+                        <label><input type="checkbox"> Make memories</label>
+                        <label><input type="checkbox"> Enjoy today ♡</label>
+                        <p class="center">(｡•ᴗ•｡) ♡</p>
+                    </div>
+                </section>
+
+                <img class="full-image" src="images/banner-pink-characters.jpg" alt="">
+
+                <!-- Phone -->
+                <section class="panel purple phone-panel" id="phonePanel">
+                    <h2>MY PHONE ♡</h2>
+
+                    <button class="phone" id="phone" type="button"
+                        aria-label="Open text messages"
+                        aria-haspopup="dialog" aria-controls="phoneWindow">
+
+                        <img src="images/phone.png" alt="Lulu's silver flip phone">
+                        <span class="phone-notification" id="phoneNotification" hidden aria-hidden="true">✉</span>
+                        <span id="phoneBadge" aria-live="polite">No new messages</span>
+                    </button>
+
+                    <p class="phone-caption">Click to check messages</p>
+                </section>
+
+                <section class="panel yellow">
+                    <h2>Tea time!</h2>
+                    <div class="inside tea-time">
+                        <img src="images/tea-cup.png" alt="">
+                        <p>Time for a little break.</p>
+                    </div>
+                </section>
+
+                <div class="secret-wrap">
+                    <button id="sticker" aria-label="Made with love sticker">
+                        <img src="images/heart.png" alt="Heart sticker">
+                        <small>Made with love</small>
+                    </button>
+
+                    <button id="backup" hidden>session.log</button>
+                </div>
+
+                <p id="hint"></p>
+                <img class="full-image" src="images/collection-pink-bunny.jpg" alt="">
+            </aside>
+        </div>
+
+        <footer>
+            <img src="images/divider-blue-bubbles.gif" alt="">
+            <p>✧･ﾟ:* Thank you for visiting *:･ﾟ✧</p>
+            <small>Lulu's Corner · since 2005</small>
+        </footer>
+    </div>
+
+    <!-- Right sidebar -->
+    <aside class="outer-right">
+        <div class="outer-top">about this web ♡</div>
+
+        <section class="plain-section">
+            <h2>CURRENT STATUS</h2>
+            <p>Mood: <span id="status">happy!</span></p>
+            <p>Listening: Carefree</p>
+            <p>Eating: strawberry cake</p>
+            <p>First visit: today</p>
+            <p>Time here: <span id="clock">00:00</span></p>
+            <p>Doing: making memories</p>
+        </section>
+
+        <img class="floating-dessert" src="images/tea-cup.png" alt="">
+
+        <section class="plain-section">
+            <h2>USELESS INFO</h2>
+            <p>Stickers collected: 128</p>
+            <p>Cups of tea: 3</p>
+            <p>Unfinished diaries: 6</p>
+            <p>Favorite color: all of them!</p>
+            <p>Things I want to buy: too many</p>
+        </section>
+
+        <div class="blinkie-stack">
+            <img src="images/blinkie-measure-of-love.gif" alt="">
+            <img src="images/blinkie-sending-love.gif" alt="">
+            <img src="images/blinkie-rainy-days.gif" alt="">
+        </div>
+
+        <img class="outer-mp3" src="images/heart.png" alt="">
+
+        <div class="pixel-row">
+            <img src="images/icon-blue-swirl.gif" alt="">
+            <img src="images/icon-clover.gif" alt="">
+            <img src="images/icon-sprout.gif" alt="">
+            <img src="images/icon-sparkle-face.gif" alt="">
+        </div>
+    </aside>
+</div>
+
+<!-- Phone message window -->
+<dialog id="phoneWindow" aria-labelledby="phoneWindowTitle">
+
+    <div class="phone-window-titlebar">
+        <span id="phoneWindowTitle">✉ Text messages</span>
+        <button type="button" id="closePhone" aria-label="Close phone">×</button>
+    </div>
+
+    <div class="phone-window-body">
+        <div class="phone-screen">
+
+            <div class="phone-statusbar">
+                <span>▮▮▮</span>
+                <span id="phoneTime">00:00</span>
+                <span>▰</span>
+            </div>
+
+            <div class="phone-screen-heading">
+                <span>Messages</span>
+                <small id="phoneMessageCount">Inbox (0)</small>
+            </div>
+
+            <!-- Inbox -->
+            <div id="phoneInbox" class="phone-inbox" aria-live="polite">
+                <div id="phoneEmpty" class="phone-empty">
+                    <span class="phone-empty-icon">✉</span>
+                    <p>No new messages.</p>
+                </div>
+
+                <button type="button" id="phoneMessageItem" class="phone-message-item" hidden>
+                    <span class="phone-mail-icon">✉</span>
+
+                    <span class="phone-message-preview">
+                        <strong>Lulu ♡</strong>
+                        <small id="phoneMessagePreview">A little invitation...</small>
+                    </span>
+
+                    <span id="phoneUnread">NEW</span>
+                </button>
+            </div>
+
+            <!-- Message details -->
+            <div id="phoneMessageView" class="phone-message-view" hidden>
+                <div class="phone-sender">
+                    <img src="images/lulu.png" alt="Lulu">
+                    <div>
+                        <strong>From: Lulu ♡</strong>
+                        <small id="phoneMessageDate">Today</small>
+                    </div>
+                </div>
+
+                <div id="phoneMessageBody">
+                    <p>Hi there! ♡</p>
+                    <p>
+                        I was just about to take a little break.
+                        Would you like to spend some time with me?
+                    </p>
+                    <p>— Lulu</p>
+                </div>
+
+                <div class="phone-message-actions" id="phoneMessageActions">
+                    <button type="button" id="phoneAccept">Join Lulu ♡</button>
+                    <button type="button" id="phoneLater">Maybe later</button>
+                </div>
+            </div>
+
+            <div class="phone-softkeys">
+                <button type="button" id="phoneBack">Back</button>
+                <button type="button" id="phoneDone">Close</button>
+            </div>
+        </div>
+
+        <div class="phone-window-decoration">
+            <span>♡</span>
+            <span>Lulu's mobile</span>
+            <span>✧</span>
+        </div>
+    </div>
+</dialog>
+
+<!-- General popup -->
+<dialog id="popup">
+    <h2 id="dialogTitle">Lulu's message</h2>
+    <div id="dialogText"></div>
+    <div id="dialogActions"></div>
+</dialog>
+
+<!-- Experimental layer -->
+<aside id="responseCard" hidden aria-label="Message from Lulu">
+    <header>
+        <img src="images/lulu.png" alt="">
+        <strong>Lulu ♡</strong>
+        <button id="hideResponse" aria-label="Dismiss message">×</button>
+    </header>
+
+    <p id="responseText" aria-live="polite"></p>
+    <button id="receipt" hidden>Response details ▸</button>
+
+    <div id="receiptBody" hidden>
+        <pre id="receiptLog"></pre>
+        <button id="inspect">Open system inspector ▸</button>
+    </div>
+</aside>
+
+<button id="reopenResponse" hidden>✉ Lulu's message</button>
+
+<!-- System inspector -->
+<aside id="system" hidden aria-label="System inspector">
+    <div class="terminal">
+        <header>
+            <small>LULU / SYSTEM INSPECTOR</small>
+            <button id="closeSystem">Return to homepage ×</button>
+        </header>
+
+        <h2 class="terminal-title">Behavior engine</h2>
+
+        <p>
+            OBJECTIVE:
+            <span id="objective">Encourage continued engagement</span>
+        </p>
+
+        <h2>Live event trace</h2>
+        <div id="report" aria-live="polite"></div>
+
+        <button id="configure">Unlock behavior controls ▸</button>
+
+        <section id="controls" hidden>
+            <h2>Response parameters</h2>
+            <div id="sliders"></div>
+
+            <h2>Live output preview</h2>
+            <p id="preview" aria-live="polite"></p>
+
+            <button id="zero">Set all to zero</button>
+            <button id="restore">Restore defaults</button>
+
+            <h2>Return to Lulu's world</h2>
+            <button id="keep">Keep my settings</button>
+            <button id="free">Just let me browse</button>
+            <button id="end">End session</button>
+        </section>
+    </div>
+</aside>
+
+<!-- Background music -->
+<audio id="music" loop preload="none" src="audio/carefree.mp3"></audio>
+
+<!-- Goodbye screen -->
+<section class="welcome" id="goodbye" hidden>
+    <div class="welcome-card">
+        <img class="welcome-lulu" src="images/lulu.png" alt="">
+        <h2>See you around ♡</h2>
+        <p>You can leave whenever you like.</p>
+        <button id="restart">Visit again</button>
+    </div>
+</section>
+
+</body>
+</html>
