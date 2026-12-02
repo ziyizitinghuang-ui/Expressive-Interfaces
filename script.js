@@ -1539,7 +1539,7 @@ momentWindow.setAttribute(
 momentWindow.innerHTML = `
     <div class="moment-titlebar">
         <span id="momentTitle">
-            ♡ A Little Moment with Lulu
+            ♡ A Little Escape with Lulu
         </span>
 
         <button id="closeMoment"
@@ -1788,7 +1788,7 @@ function renderStage(stage) {
     $("momentTitle").textContent =
         stage >= 5
             ? "LULU_ENGINE / EXPERIENCE INSPECTOR"
-            : "♡ A Little Moment with Lulu";
+            : "♡ A Little Escape with Lulu";
 
     switch (stage) {
         case 0:
@@ -1829,7 +1829,7 @@ function renderStage(stage) {
 
 function renderMood() {
     setContent(`
-        ${progress(0, "A LITTLE MOMENT")}
+        ${progress(0, "A Little Escape")}
 
         <img class="moment-avatar"
             src="images/lulu.png"
@@ -1919,7 +1919,7 @@ function renderMood() {
 
 function renderRoom() {
     setContent(`
-        ${progress(1, "A LITTLE MOMENT")}
+        ${progress(1, "A Little Escape")}
 
         <h1>A little break together</h1>
 
@@ -2079,7 +2079,7 @@ function renderRoom() {
 
 function renderGift() {
     setContent(`
-        ${progress(2, "A LITTLE MOMENT")}
+        ${progress(2, "A Little Escape")}
 
         <img class="moment-avatar"
             src="images/lulu.png"
@@ -2307,7 +2307,7 @@ function letterParagraphs() {
 
 function renderLetter() {
     setContent(`
-        ${progress(3, "A LITTLE MOMENT")}
+        ${progress(3, "A Little Escape")}
 
         <h1>A letter for you</h1>
 
